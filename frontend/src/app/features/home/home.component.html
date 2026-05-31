@@ -1,0 +1,60 @@
+<header class="hero">
+  <div class="container">
+    <div class="col-lg-7">
+      <span class="badge badge-soft mb-3"
+        >B2B and B2C construction marketplace</span
+      >
+      <h1 class="display-4 fw-bold">
+        Buy cement, steel, bricks, sand, tiles and site essentials in one place.
+      </h1>
+      <p class="lead">
+        Fast local fulfillment, GST-ready billing, bulk pricing, COD, and
+        on-account payment support.
+      </p>
+      <a routerLink="/products" class="btn btn-brand btn-lg">Shop materials</a>
+    </div>
+  </div>
+</header>
+<section class="section">
+  <div class="container">
+    <h2>Featured categories</h2>
+    <div class="row g-3">
+      @for (c of categories(); track c.id) {
+        <div class="col-6 col-md-3">
+          <div class="card h-100 p-3">
+            <h5>{{ c.name }}</h5>
+            <p class="text-muted small mb-0">{{ c.description }}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+<section class="section bg-white">
+  <div class="container">
+    <h2 class="mb-4">Featured products</h2>
+    <div class="row g-4">
+      @for (p of featured(); track p.id) {
+        <div class="col-md-3">
+          <div class="card h-100">
+            <div
+              class="product-img d-flex align-items-center justify-content-center fw-bold"
+            >
+              {{ p.category }}
+            </div>
+            <div class="card-body">
+              <h5>{{ p.name }}</h5>
+              <p class="small text-muted">{{ p.sku }} | Stock {{ p.stock }}</p>
+              <div class="price mb-3">INR {{ p.price }} / {{ p.unit }}</div>
+              <a
+                href="/products/{{ p.slug }}"
+                class="btn btn-outline-dark w-100"
+                >View</a
+              >
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

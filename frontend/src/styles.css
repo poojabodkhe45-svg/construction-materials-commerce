@@ -1,0 +1,13 @@
+﻿:root { --brand:#f5b301; --ink:#17202a; --muted:#667085; --line:#e6e8ec; --bg:#f8fafc; }
+body { margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif; color:var(--ink); background:var(--bg); }
+.navbar { border-bottom:1px solid var(--line); background:white; }
+.btn-brand { background:var(--brand); border-color:var(--brand); color:#151515; font-weight:700; }
+.hero { min-height:520px; display:grid; align-items:center; color:white; background:linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.24)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80') center/cover; }
+.section { padding:56px 0; }
+.card { border:1px solid var(--line); border-radius:8px; box-shadow:none; }
+.product-img { aspect-ratio:4/3; object-fit:cover; background:#eef1f5; }
+.price { font-weight:800; color:#0f766e; }
+.badge-soft { background:#fff7d6; color:#7a4b00; }
+.footer { background:#111827; color:#d1d5db; padding:36px 0; }
+.dashboard-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap:16px; }
+@media (max-width: 768px) { .hero { min-height:420px; } .section { padding:36px 0; } }

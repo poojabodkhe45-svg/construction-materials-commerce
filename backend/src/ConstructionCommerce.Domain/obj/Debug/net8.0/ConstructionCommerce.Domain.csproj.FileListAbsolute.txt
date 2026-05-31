@@ -1,0 +1,11 @@
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\bin\Debug\net8.0\ConstructionCommerce.Domain.deps.json
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\bin\Debug\net8.0\ConstructionCommerce.Domain.dll
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\bin\Debug\net8.0\ConstructionCommerce.Domain.pdb
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ConstructionCommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ConstructionCommerce.Domain.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ConstructionCommerce.Domain.AssemblyInfo.cs
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ConstructionCommerce.Domain.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ConstructionCommerce.Domain.dll
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\refint\ConstructionCommerce.Domain.dll
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ConstructionCommerce.Domain.pdb
+C:\Users\HP\Documents\Codex\2026-05-30\files-mentioned-by-the-user-pasted\outputs\construction-materials-commerce\backend\src\ConstructionCommerce.Domain\obj\Debug\net8.0\ref\ConstructionCommerce.Domain.dll

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "projects": {
+    "construction-commerce-frontend": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": { "builder": "@angular-devkit/build-angular:application", "options": { "outputPath": "dist/construction-commerce-frontend", "index": "src/index.html", "browser": "src/main.ts", "tsConfig": "tsconfig.app.json", "styles": ["node_modules/bootstrap/dist/css/bootstrap.min.css", "src/styles.css"], "assets": [{ "glob": "**/*", "input": "public" }] } },
+        "serve": { "builder": "@angular-devkit/build-angular:dev-server", "options": { "buildTarget": "construction-commerce-frontend:build" } }
+      }
+    }
+  },
+  "cli": {
+    "analytics": "3b5f4c50-b3b7-440c-8415-f817f0fdd249"
+  }
+}

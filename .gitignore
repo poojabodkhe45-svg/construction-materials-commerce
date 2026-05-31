@@ -1,0 +1,29 @@
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/.vs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# App Settings
+appsettings.Development.json
+
+# OS Files
+.DS_Store
+Thumbs.db
