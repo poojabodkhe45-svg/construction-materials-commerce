@@ -1,10 +1,10 @@
 ﻿# Construction Materials eCommerce Platform
 Full-stack B2B/B2C construction materials marketplace scaffold using Angular 20, ASP.NET Core 8 Web API, Entity Framework Core Code First, SQL Server, JWT authentication, role authorization, Swagger, FluentValidation, Serilog, local image storage, Docker, clean layers, repository/unit-of-work patterns, soft delete, and audit fields.
 ## Solution Layout
-- ackend/src/ConstructionCommerce.Api - Controllers, middleware, Swagger, JWT, DI, API host
-- ackend/src/ConstructionCommerce.Application - DTOs, validators, service contracts and implementations
-- ackend/src/ConstructionCommerce.Domain - Entity models, enums, shared base classes
-- ackend/src/ConstructionCommerce.Infrastructure - EF Core DbContext, repositories, unit of work, seed data
+- Backend/src/ConstructionCommerce.Api - Controllers, middleware, Swagger, JWT, DI, API host
+- Backend/src/ConstructionCommerce.Application - DTOs, validators, service contracts and implementations
+- Backend/src/ConstructionCommerce.Domain - Entity models, enums, shared base classes
+- Backend/src/ConstructionCommerce.Infrastructure - EF Core DbContext, repositories, unit of work, seed data
 - rontend - Angular 20 standalone app with lazy feature routes and responsive commerce/admin pages
 ## Quick Start
 ### Backend
@@ -16,7 +16,7 @@ dotnet run --project src/ConstructionCommerce.Api
 `
 Swagger: https://localhost:7044/swagger
 Default admin:
-- Email: dmin@buildmart.local
+- Email: admin@buildmart.local
 - Password: Admin@12345
 ### Frontend
 `powershell
